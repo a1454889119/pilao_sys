@@ -1,0 +1,8 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+<qresource prefix="/">
+    <file>images/1.jpg</file>
+    <file>images/anniu.png</file>
+</qresource>
+</RCC>
+
